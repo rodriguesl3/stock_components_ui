@@ -35,7 +35,7 @@
     "enzyme": "^3.11.0",
     "enzyme-adapter-react-16": "^1.15.2",
     "enzyme-to-json": "^3.4.4",
-    "jest": "^25.2.3",
+    "jest": "^30.2.0",
     "prettier-standard": "^16.2.1",
     "rollup": "^2.2.0",
     "rollup-plugin-commonjs": "^10.1.0",
@@ -44,7 +44,7 @@
     "rollup-plugin-typescript2": "^0.27.0",
     "standard": "^14.3.3",
     "standard-prettier": "^1.0.1",
-    "storybook": "^5.3.17",
+    "storybook": "^10.2.8",
     "ts-jest": "^25.2.1",
     "typescript": "^3.8.3"
   },
